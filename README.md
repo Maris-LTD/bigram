@@ -6,8 +6,7 @@
 - Chức năng: tính xác suất câu, sinh câu từ mô hình.
 
 ## Tập dữ liệu
-- Corpus đặt trong thư mục `corpus/Van hoa` (có thể có thư mục con). Định dạng: file văn bản (.txt), encoding UTF-8 / UTF-16 / Windows-1258.
-- Nếu nộp bài: ghi rõ link tải corpus hoặc đường dẫn đến tập dữ liệu đã dùng.
+- Corpus đặt trong thư mục `corpus`. Định dạng: file văn bản (.txt), encoding UTF-8 / UTF-16 / Windows-1258.
 
 ## Cách chạy
 ```bash
