@@ -12,4 +12,3 @@
 ```bash
 python simple_bigram_language_model.py
 ```
-Chương trình sẽ: (1) đọc toàn bộ file trong `corpus/Van hoa`, (2) xây bigram với `<s>` và `</s>`, (3) in xác suất câu "Hôm nay trời đẹp lắm", (4) in 5 câu sinh ra từ mô hình.
